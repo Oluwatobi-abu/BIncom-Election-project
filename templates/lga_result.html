@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Summed LGA Result</h2>
+
+{% if results %}
+<table border="1">
+    <tr>
+        <th>Party</th>
+        <th>Total Score</th>
+    </tr>
+    {% for row in results %}
+    <tr>
+        <td>{{ row.party_abbreviation }}</td>
+        <td>{{ row.total_score }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% else %}
+<p>No results found for this LGA.</p>
+{% endif %}
+{% endblock %}

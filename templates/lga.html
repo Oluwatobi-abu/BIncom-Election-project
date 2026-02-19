@@ -1,0 +1,13 @@
+<h2>Select LGA</h2>
+
+<form method="POST">
+    <select name="lga_id">
+        {% for lga in lgas %}
+        <option value="{{ lga.lga_id }}">
+            {{ lga.lga_name }}
+        </option>
+        {% endfor %}
+    </select>
+
+    <button type="submit">See Result</button>
+</form>
